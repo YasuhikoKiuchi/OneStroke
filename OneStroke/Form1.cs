@@ -315,12 +315,6 @@ namespace OneStroke
             length = random.Next(10) + 5;
         }
 
-        private void Form1_Click(object sender, EventArgs e)
-        {
-            Init();
-            timProgress.Start(); // 撮影用
-        }
-
         // --------------------------------------------------
 
         private void StartGame() // 自動でステージ作成後、ゲームを開始する処理
